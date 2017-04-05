@@ -1,1 +1,0 @@
-The com module is built using the knockoutjs library (www.knockoutjs.com). Data fields are marked with "data-bind" attributes, and code is linked to those using ko.observable() and ko.computed() (and probably others)
