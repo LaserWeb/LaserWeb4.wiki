@@ -32,6 +32,7 @@ git checkout gh-pages && git pull && git merge dev-es6 && npm run bundle-dev && 
 
 
 
+## Please Note:
 
 * Application state is in a redux store.
   * e.g. document tree, operations, settings, camera position, current tab
