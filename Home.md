@@ -24,3 +24,5 @@ Credits:
     Ariel Yahni (Beta testing)
     Anthony Bolgar (Documentation)
     Peter van der Walt (Project Founder, retired from project)
+
+    And of course all the users who have helped move this project along. 
