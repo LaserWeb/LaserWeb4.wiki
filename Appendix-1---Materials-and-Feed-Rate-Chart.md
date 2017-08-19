@@ -1,0 +1,1 @@
+## ******Please Note - All values given here are approximations as individual samples of a material, actual power of a CO2 laser tube, and recommended feed rates all have variations, your mileage will definitely vary, just use these values as a starting guideline, some experimentation will be required. ******
