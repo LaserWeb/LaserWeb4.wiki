@@ -1,3 +1,3 @@
 Test of image for wiki
 
-![Ray Gun](/image/MeRayGun.pmg)
+![Ray Gun](/images/MeRayGun.pmg)
