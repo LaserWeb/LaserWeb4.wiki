@@ -1,1 +1,1 @@
-[[/images/MeRayGun.png|alt=Ray Gun]]
+[[images/MeRayGun.png|alt=Ray Gun]]
