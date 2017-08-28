@@ -26,3 +26,11 @@ Credits:
     Peter van der Walt (Project Founder, retired from project)
 
     And of course all the users who have helped move this project along. 
+
+## Disclaimer:
+<li>You will not hold the author or contributors of LaserWeb liable for any damage to equipment or persons from the use of LaserWeb.</li>
+<li>You know the potential hazards in using high power lasers and high voltages.</li>
+<li>You will wear professional laser-eye-protection when using a laser controlled by LaserWeb.</li>
+<li>You will use the LaserWeb software in a legal and safe manner.</li>
+<li>You relieve the author and contributors from any liability arising from the use or distribution of the LaserWeb software.</li>
+<li>You are entirely operating at your own risk. Lasers can be lethally dangerous.</li>
