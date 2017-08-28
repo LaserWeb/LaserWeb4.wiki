@@ -1,1 +1,1 @@
-![](LaserWeb4.wiki\images\MeRayGun.png)
+![](LaserWeb4.wiki\images\MeRayGun.png);
