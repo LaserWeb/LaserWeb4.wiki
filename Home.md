@@ -9,6 +9,8 @@ Moving forward, all official documentation for LaserWeb/CNCWeb will be found in 
     generating GCODE from DXF/SVG/BITMAP/JPG/PNG files for Lasers and CNC Mills
     controlling a connected CNC / Laser machine (running either Grbl 1.1f or Smoothieware firmware-cnc.bin)
 
+![](https://github.com/LaserWeb/LaserWeb4/issues/url)
+
 This Application is built for Chrome Browser only!
 
  
