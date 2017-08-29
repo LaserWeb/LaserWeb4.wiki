@@ -10,6 +10,7 @@ We have ported the ingenious GRBL 1.1 to LPC1769 boards (like Smoothieboard, Coh
 For an easy install of grbl-LPC, we have prepared several precompiled firmware versions.
 Please check https://github.com/cprezzi/grbl-LPC/releases for the latest versions available.
 
+    Rename the downloaded firmware file to firmware.bin
     Save the firmware.bin to the SD card
     Reboot your board
     Connect the board from LaserWeb4
