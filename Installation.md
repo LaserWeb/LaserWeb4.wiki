@@ -23,7 +23,7 @@ You can proceed with Initial Configuration.
 
 LaserWeb is available as an http://appimage.org/ installer - it doesn't get any easier to deploy on Linux!  Supported by most modern distributions
 
-
+![](http://cncpro.co/images/appimage.PNG)
 
 * Go to https://github.com/LaserWeb/LaserWeb4-Binaries/releases and download the AppImage for x86 or x64  from linux32 or linux64 respectively
 * Optional: Make the AppImage executable
