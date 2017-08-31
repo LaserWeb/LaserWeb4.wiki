@@ -7,7 +7,7 @@ Initial Firmware Config:
 Settings:  
 ->[Machine Profiles](https://github.com/LaserWeb/LaserWeb4/wiki/3-Settings-%7D-Machine-Profile)  
 ->[Machine](https://github.com/LaserWeb/LaserWeb4/wiki/3.1-Settings-%7D-Machine)  
-->[File Settings](https://github.com/LaserWeb/LaserWeb4/wiki/3.2-Settings-%7D-File Settings)  
+->[File Settings](https://github.com/LaserWeb/LaserWeb4/wiki/3.2-Settings-%7D-File-Settings)  
 ->[GCode](https://github.com/LaserWeb/LaserWeb4/wiki/3.3-Settings-%7D-Gcode)  
 ->[Application](https://github.com/LaserWeb/LaserWeb4/wiki/3.4-Settings-%7D-Application)  
 Usage:  
