@@ -6,7 +6,7 @@ Initial Firmware Config:
 ->[Smoothieware](https://github.com/LaserWeb/LaserWeb4/wiki/2.3-Initial-Configuration-Smoothieware)  
 Settings:  
 ->[Machine Profiles](https://github.com/LaserWeb/LaserWeb4/wiki/3-Settings-%7D-Machine-Profile)  
-->[Machine](https://github.com/LaserWeb/LaserWeb4/wiki/3.1-Settings-%7D-Machine-Settings)  
+->[Machine](https://github.com/LaserWeb/LaserWeb4/wiki/3.1-Settings-%7D-Machine)  
 ->[File Settings](https://github.com/LaserWeb/LaserWeb4/wiki/3.2-Settings-%7D-Files)  
 ->[GCode](https://github.com/LaserWeb/LaserWeb4/wiki/3.3-Settings-%7D-Gcode)  
 ->[Application](https://github.com/LaserWeb/LaserWeb4/wiki/3.4-Settings-%7D-Application)  
