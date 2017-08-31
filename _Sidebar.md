@@ -6,12 +6,12 @@ Initial Firmware Config
 -[Smoothieware](https://github.com/LaserWeb/LaserWeb4/wiki/2.3-Initial-Configuration-Smoothieware)  
 Setup  
 -[Machine Profiles](https://github.com/LaserWeb/LaserWeb4/wiki/3-Settings-%7D-Machine-Profile)  
- [Machine Settings](https://github.com/LaserWeb/LaserWeb4/wiki/3.1-Settings-%7D-Machine-Settings)  
- [Files](https://github.com/LaserWeb/LaserWeb4/wiki/3.2-Settings-%7D-Files)  
- [GCode](https://github.com/LaserWeb/LaserWeb4/wiki/3.3-Settings-%7D-Gcode)  
- [Application](https://github.com/LaserWeb/LaserWeb4/wiki/3.4-Settings-%7D-Application)  
+-[Machine Settings](https://github.com/LaserWeb/LaserWeb4/wiki/3.1-Settings-%7D-Machine-Settings)  
+-[Files](https://github.com/LaserWeb/LaserWeb4/wiki/3.2-Settings-%7D-Files)  
+-[GCode](https://github.com/LaserWeb/LaserWeb4/wiki/3.3-Settings-%7D-Gcode)  
+-[Application](https://github.com/LaserWeb/LaserWeb4/wiki/3.4-Settings-%7D-Application)  
 Usage
- [Working with Files](https://github.com/LaserWeb/LaserWeb4/wiki/4.1-Working-with-files)  
- [Working with Images](https://github.com/LaserWeb/LaserWeb4/wiki/4.2-Working-with-Images-for-Rastering)  
+-[Working with Files](https://github.com/LaserWeb/LaserWeb4/wiki/4.1-Working-with-files)  
+-[Working with Images](https://github.com/LaserWeb/LaserWeb4/wiki/4.2-Working-with-Images-for-Rastering)  
 [Appendix 1: Materials and Feeds](https://github.com/LaserWeb/LaserWeb4/wiki/Appendix-1---Materials-and-Feed-Rate-Chart)  
 [Developers Notes](https://github.com/LaserWeb/LaserWeb4/wiki/Developer-Notes-For-Contributions)  
