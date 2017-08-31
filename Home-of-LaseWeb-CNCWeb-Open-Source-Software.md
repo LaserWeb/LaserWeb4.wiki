@@ -7,7 +7,7 @@ Moving forward, all official documentation for LaserWeb/CNCWeb will be found in 
 ## LaserWeb / CNCWeb 4.0 is an application for:
 
     generating GCODE from DXF/SVG/BITMAP/JPG/PNG files for Lasers and CNC Mills
-    controlling a connected CNC / Laser machine (running either Grbl 1.1f or Smoothieware firmware-cnc.bin)
+    controlling a connected CNC / Laser machine (running either Grbl, Smoothieware, TinyG or MarlinKimbra)
 ![](https://user-images.githubusercontent.com/3101946/29824987-fb84c4d6-8ca0-11e7-8a5e-6fd0178933c1.PNG)
 
 This Application is built for Chrome Browser only!
