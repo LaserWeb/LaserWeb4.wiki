@@ -126,8 +126,10 @@ You can stop the server with
 ```
 sudo systemctl stop lw.comm-server
 ```
-(The logs will get added to /var/log/syslog)
+(The logs will get added to /var/log/syslog)  
+
 Start the frontend
+(doesn't work on the Raspi itself, you have to use a PC with Windows, Linux or OSX)
 ```
     Connect your machine to one of the USB ports
     Open Chrome (or Chromium) on any PC in your network.
