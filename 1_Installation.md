@@ -128,7 +128,7 @@ sudo systemctl stop lw.comm-server
 ```
 (The logs will get added to /var/log/syslog)  
 
-Start the frontend
+Start the frontend  
 (doesn't work on the Raspi itself, you have to use a PC with Windows, Linux or OSX)
 ```
     Connect your machine to one of the USB ports
