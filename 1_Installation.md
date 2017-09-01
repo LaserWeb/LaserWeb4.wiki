@@ -47,7 +47,7 @@ Start from a clean Rasbian image, on a Raspberry Pi 2 or 3.
 Install Node  6.x
 ```
 curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -  
-apt-get install -y nodejs
+sudo apt-get install -y nodejs
 ```
 
 Confirm you have the correct NPM version (should be >=3.10.10)
