@@ -45,38 +45,38 @@ This procedure is not tested yet!
 Start from a clean Rasbian image, on a Raspberry Pi 2 or 3.
 
 Install Node  6.x
-
 ```curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -  
-apt-get install -y nodejs```
+apt-get install -y nodejs
+```
 
 Confirm you have the correct NPM version (should be >=3.10.10)
-
-```npm -v```
+```npm -v  
+```
 
 Confirm you have the correct NodeJS version (should be >= 6.9.4)
-
-```node -v```
+```node -v  
+```
 
 
 Install git
-
-sudo apt-get update
-sudo apt-get install git
-
+```sudo apt-get update  
+sudo apt-get install git  
+```
 
 Download and install LaserWeb server
-
+```
 cd /home/pi
 git clone https://github.com/LaserWeb/lw.comm-server.git
 cd lw.comm-server
 sudo npm install serialport --unsafe-perm --build-from-source
 sudo npm install
-
+```
 
 Manually start the server
-
-cd /home/pi/lw.comm-server
-node server.js
+```
+cd /home/pi/lw.comm-server  
+node server.js  
+```
 
 You should get the following console response:
 
