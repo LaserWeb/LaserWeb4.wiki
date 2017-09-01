@@ -109,7 +109,7 @@ Now that you know it's working, you can setup the autostart of the service.
 
 Setup Systemd to automatically start the LaserWeb server
 ```
-cp /home/pi/lw.comm-server/lw.comm-server.service /etc/systemd/system/lw.comm-server.service
+sudo cp /home/pi/lw.comm-server/lw.comm-server.service /etc/systemd/system/lw.comm-server.service
 sudo systemctl enable lw.comm-server.service
 sudo systemctl start lw.comm-server
 ```
