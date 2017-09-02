@@ -1,9 +1,9 @@
 [Home](https://github.com/LaserWeb/LaserWeb4/wiki)  
 *Installation:*  
-|– [Windows](https://github.com/LaserWeb/LaserWeb4/wiki/1.1-Installation-on-Windows)
-|– [Mac OSX](https://github.com/LaserWeb/LaserWeb4/wiki/1.2-Installation-on-Mac-OSX)
-|– [Linux (x86)](https://github.com/LaserWeb/LaserWeb4/wiki/1.3-Installation-on-Linux-(x86))
-|– [RaspberryPi](https://github.com/LaserWeb/LaserWeb4/wiki/1.4-Installation-on-RaspberryPi)
+|– [Windows](https://github.com/LaserWeb/LaserWeb4/wiki/1.1-Installation-on-Windows)  
+|– [Mac OSX](https://github.com/LaserWeb/LaserWeb4/wiki/1.2-Installation-on-Mac-OSX)  
+|– [Linux (x86)](https://github.com/LaserWeb/LaserWeb4/wiki/1.3-Installation-on-Linux-(x86))  
+|– [RaspberryPi](https://github.com/LaserWeb/LaserWeb4/wiki/1.4-Installation-on-RaspberryPi)  
 *Initial Firmware Config:*  
 |– [GRBL 1.1](https://github.com/LaserWeb/LaserWeb4/wiki/2.1-Initial-Configuration-GRBL-1.1)  
 |– [GRBL-LPC](https://github.com/LaserWeb/LaserWeb4/wiki/2.2-Initial-Configuration---GRBL-LPC-1.1)  
