@@ -13,6 +13,6 @@ Settings:
 Usage:  
 |– [Working with Files](https://github.com/LaserWeb/LaserWeb4/wiki/4.1-Working-with-files)  
 |– [Working with Images](https://github.com/LaserWeb/LaserWeb4/wiki/4.2-Working-with-Images-for-Rastering)  
-Appendix:
+Appendix:  
 |– [Materials and Feeds](https://github.com/LaserWeb/LaserWeb4/wiki/Appendix-1---Materials-and-Feed-Rate-Chart)  
 |– [How to Contribute](https://github.com/LaserWeb/LaserWeb4/wiki/How-to-Contribute)  
