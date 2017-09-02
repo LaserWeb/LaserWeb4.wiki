@@ -1,6 +1,6 @@
 [Home](https://github.com/LaserWeb/LaserWeb4/wiki)  
 *Installation:*  
-|– [Windows](https://github.com/LaserWeb/LaserWeb4/wiki/1.1-Installation-on-Windows)  
+|– [Windows](1.1-Installation-on-Windows)  
 |– [Mac OSX](https://github.com/LaserWeb/LaserWeb4/wiki/1.2-Installation-on-Mac-OSX)  
 |– [Linux (x86)](https://github.com/LaserWeb/LaserWeb4/wiki/1.3-Installation-on-Linux-(x86-only))  
 |– [RaspberryPi](https://github.com/LaserWeb/LaserWeb4/wiki/1.4-Installation-on-RaspberryPi)  
