@@ -1,5 +1,3 @@
-## How to contribute ?
-
 Same as Smoothieware github guidline :
 
     Fork the original repositiory.
