@@ -4,6 +4,8 @@
 |– [Mac OSX](1.2-Installation-on-Mac-OSX)  
 |– [Linux (x86)](1.3-Installation-on-Linux-(x86-only))  
 |– [RaspberryPi](1.4-Installation-on-RaspberryPi)  
+*Connecting to machine:*  
+|– [Connecting to Machine](2.0-Connecting-to-machine)  
 *Initial Firmware Config:*  
 |– [GRBL 1.1](2.1-Initial-Configuration-GRBL-1.1)  
 |– [GRBL-LPC](2.2-Initial-Configuration---GRBL-LPC-1.1)  
