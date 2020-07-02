@@ -22,3 +22,4 @@
 *Appendix:*  
 |– [Materials and Feeds](Appendix-1-Materials-and-Feed-Rate-Chart)  
 |– [How to Contribute](How-to-Contribute)  
+|- [How-to-compile](How-to-compile)
