@@ -2,7 +2,7 @@
 *Installation:*  
 |– [Windows](1.1-Installation-on-Windows)  
 |– [Mac OSX](1.2-Installation-on-Mac-OSX)  
-|– [Linux (x86)](1.3-Installation-on-Linux-(x86-only))  
+|– [Linux (x86/x64)](1.3-Installation-on-Linux)  
 |– [RaspberryPi](1.4-Installation-on-RaspberryPi)  
 *Connecting to machine:*  
 |– [Connecting to Machine](2.0-Connecting-to-machine)  
