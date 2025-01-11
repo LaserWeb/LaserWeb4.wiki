@@ -1,6 +1,6 @@
 # Welcome to the LaserWeb/CNCWeb wiki!
 
-This is the official documentation for LaserWeb/CNCWeb initiated by Anthony Bolgar (RIP). Further information can be found on the LaserWeb website https://laserweb.yurl.ch
+This is the official documentation for LaserWeb/CNCWeb initiated by Anthony Bolgar (RIP!). Further information can be found on the LaserWeb website https://laserweb.yurl.ch
 
  
 ## LaserWeb / CNCWeb 4.0 is an application for:
